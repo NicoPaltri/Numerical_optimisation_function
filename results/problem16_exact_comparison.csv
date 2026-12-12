@@ -1,0 +1,7 @@
+method,n,gradnorm,iterations,kmax,reason,seconds,gap,exitflag,configuration
+Modified Newton,2,1.11022302462516e-16,4,300,Gradient tolerance satisfied,0.00234670833333333,0,1,delta=1
+Fletcher-Reeves,2,9.42282843011e-09,39,300,Gradient tolerance satisfied,0.139245,-4.44089209850063e-16,1,direct
+Modified Newton,1000,4.504730791138e-09,4,300,Gradient tolerance satisfied,0.0022855,5.6843418860808e-14,1,delta=1
+Fletcher-Reeves,1000,9.98066695277e-09,1707,30000,Gradient tolerance satisfied,0.674726,-5.6843418860808e-14,1,stable
+Modified Newton,100000,5.36384811017783e-14,5,300,Gradient tolerance satisfied,0.0135529583333333,1.45519152283669e-11,1,delta=1
+Fletcher-Reeves,100000,9.99009989286e-09,19879,30000,Gradient tolerance satisfied,344.383,0,1,stable

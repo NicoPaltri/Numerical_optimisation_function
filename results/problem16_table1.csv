@@ -1,0 +1,7 @@
+method,n,gradnorm,iterations,kmax,result,order,seconds,orderStatus
+Modified Newton,2,1.11022302462516e-16,4,300,Gradient tolerance satisfied,NaN,0.014254875,short history
+Fletcher-Reeves,2,9.42282843010999e-09,39,300,Gradient tolerance satisfied,NaN,0.0136498333333333,no contracting terminal window
+Modified Newton,1000,4.504730791138e-09,4,300,Gradient tolerance satisfied,NaN,0.0124739583333333,short history
+Fletcher-Reeves,1000,9.98066695276666e-09,1707,30000,Gradient tolerance satisfied,NaN,0.333983458333333,no contracting terminal window
+Modified Newton,100000,5.36384811017783e-14,5,300,Gradient tolerance satisfied,2.91157689272388,0.0101172083333333,estimated
+Fletcher-Reeves,100000,9.99009989285719e-09,19879,30000,Gradient tolerance satisfied,NaN,228.806269666667,no contracting terminal window

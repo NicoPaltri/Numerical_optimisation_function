@@ -1,0 +1,13 @@
+method,n,kind,gradLabel,hg,hessLabel,hh,gradnorm,iterations,kmax,result,order,seconds,orderStatus,exactGradnorm,exitflag,runID,reused
+Modified Newton,2,A,exact,NaN,FD,0.0001,2.48253415324727e-16,4,300,Gradient tolerance satisfied,NaN,0.00228904166666667,short history,2.48253415324727e-16,1,Modified_Newton_2_exactG_a0.0001,0
+Fletcher-Reeves,2,A,exact,NaN,N/A,NaN,9.42282843010999e-09,39,300,Gradient tolerance satisfied,NaN,0.0136498333333333,no contracting terminal window,9.42282843010999e-09,1,Fletcher-Reeves_2_exactG_unused,1
+Modified Newton,2,B,FD,0.0001,FD,0.0001,1.11022302462516e-16,4,300,Gradient tolerance satisfied,NaN,0.007105875,short history,1.57009245868378e-16,1,Modified_Newton_2_g0.0001_b0.0001,0
+Fletcher-Reeves,2,B,FD,0.0001,N/A,NaN,8.88333710464252e-09,39,300,Gradient tolerance satisfied,NaN,0.008501,inconsistent terminal orders,8.88333702297578e-09,1,Fletcher-Reeves_2_g0.0001_unused,0
+Modified Newton,1000,A,exact,NaN,FD,0.0001,7.25049427189635e-09,4,300,Gradient tolerance satisfied,NaN,0.00387954166666667,short history,7.25049427189635e-09,1,Modified_Newton_1000_exactG_a0.0001,0
+Fletcher-Reeves,1000,A,exact,NaN,N/A,NaN,9.98066695276666e-09,1707,30000,Gradient tolerance satisfied,NaN,0.333983458333333,no contracting terminal window,9.98066695276666e-09,1,Fletcher-Reeves_1000_exactG_unused,1
+Modified Newton,1000,B,FD,0.0001,FD,0.0001,3.13306778215145e-09,4,300,Gradient tolerance satisfied,NaN,0.00372566666666667,short history,3.13306783727613e-09,1,Modified_Newton_1000_g0.0001_b0.0001,0
+Fletcher-Reeves,1000,B,FD,0.0001,N/A,NaN,9.77860692228013e-09,1646,30000,Gradient tolerance satisfied,NaN,0.299886458333333,no contracting terminal window,9.77860130469456e-09,1,Fletcher-Reeves_1000_g0.0001_unused,0
+Modified Newton,100000,A,exact,NaN,FD,0.0001,5.82922067808775e-14,5,300,Gradient tolerance satisfied,2.91157638506794,0.015312,estimated,5.82922067808775e-14,1,Modified_Newton_100000_exactG_a0.0001,0
+Fletcher-Reeves,100000,A,exact,NaN,N/A,NaN,9.99009989285719e-09,19879,30000,Gradient tolerance satisfied,NaN,228.806269666667,no contracting terminal window,9.99009989285719e-09,1,Fletcher-Reeves_100000_exactG_unused,1
+Modified Newton,100000,B,FD,0.0001,FD,0.0001,5.16668977722968e-14,5,300,Gradient tolerance satisfied,2.91157714655658,0.0197875416666667,estimated,1.45520469316533e-11,1,Modified_Newton_100000_g0.0001_b0.0001,0
+Fletcher-Reeves,100000,B,FD,0.0001,N/A,NaN,9.98929247506666e-09,18708,30000,Gradient tolerance satisfied,NaN,220.488256708333,no contracting terminal window,9.98976934351539e-09,1,Fletcher-Reeves_100000_g0.0001_unused,0
