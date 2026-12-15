@@ -1,4 +1,3 @@
-
 clear; clc; close all;
 
 % Problem dimension: start with 2, then 1000, then 100000.
@@ -9,14 +8,14 @@ n = 1000;
 
 % Newton + Armijo parameters.
 kmax = 300;
-tolgrad = 1e-8;
+tolgrad = 1e-10;
 c1 = 1e-4;
 rho = 0.5;
 btmax = 30;
 
 % Modified Newton parameters.
-delta = 1e-6;
-beta = 1e-6; % Try also 1e-2 (course notes) in a separate experiment.
+delta = 1e-10;
+beta = 1e-10;
 
 % Run Modified Newton with sparse Cholesky.
 tic;
@@ -97,3 +96,26 @@ if n == 2
     disp('Hessian corrections:'); disp(tauseq);
     disp('Eigenvalues of initial Bk:'); disp(eig(full(B0)));
 end
+
+% Check original Hessian positive definiteness
+[~, flagPD] = chol(H0);
+[~, flagMargin] = chol(H0 - delta*speye(n));
+
+fprintf('\n--- Original Hessian diagnostics ---\n');
+fprintf('Original Hessian is PD: %d\n', flagPD == 0);
+fprintf('Original Hessian satisfies delta: %d\n', ...
+    flagMargin == 0);
+fprintf('Residual norm: %.12e\n', sqrt(2*fk));
+fprintf('Iterations without correction: %d / %d\n', ...
+    sum(tauseq == 0), k);
+
+% Reference point: linear interpolation between boundaries
+x_ref = (1:n)' / (n+1);
+
+fprintf('\n--- Reference point comparison ---\n');
+fprintf('f(x_ref): %.12e\n', f(x_ref));
+fprintf('f(xk): %.12e\n', fk);
+fprintf('||xk - x_ref||: %.12e\n', norm(xk - x_ref));
+fprintf('Relative distance: %.12e\n', ...
+    norm(xk - x_ref)/norm(x_ref));
+fprintf('||gradf(x_ref)||: %.12e\n', norm(gradf(x_ref)));
