@@ -1,0 +1,19 @@
+method,n,∇f,h∇,Hf,hH,grad.norm,iters,max.iters,result (brief.desc.),rate of conv. (exp.),time
+Modified Newton,2,true,-,true,-,4.97492907041199e-13,4,300,Gradient tolerance satisfied,N/A,0.0195846666666667
+Fletcher-Reeves,2,true,-,N/A,N/A,6.09167219050564e-09,77,300,Gradient tolerance satisfied,N/A,0.028204
+Modified Newton,2,true,-,FD,1e-04,8.6565395658058e-13,4,300,Gradient tolerance satisfied,N/A,0.00668995833333333
+Fletcher-Reeves,2,true,-,N/A,N/A,6.09167219050564e-09,77,300,Gradient tolerance satisfied,N/A,0.028204
+Modified Newton,2,FD,1e-04,FD,1e-04,3.20780802149853e-13,4,300,Gradient tolerance satisfied,N/A,0.00361895833333333
+Fletcher-Reeves,2,FD,1e-04,N/A,N/A,9.07384723408387e-09,74,300,Gradient tolerance satisfied,N/A,0.0105315416666667
+Modified Newton,1000,true,-,true,-,3.40394213052764e-10,18,300,Gradient tolerance satisfied,N/A,0.00875154166666667
+Fletcher-Reeves,1000,true,-,N/A,N/A,9.92436153026867e-09,2127,30000,Gradient tolerance satisfied,N/A,1.07335791666667
+Modified Newton,1000,true,-,FD,1e-04,3.50826918215532e-10,18,300,Gradient tolerance satisfied,N/A,0.0151584583333333
+Fletcher-Reeves,1000,true,-,N/A,N/A,9.92436153026867e-09,2127,30000,Gradient tolerance satisfied,N/A,1.07335791666667
+Modified Newton,1000,FD,1e-04,FD,1e-04,3.35780332604108e-10,18,300,Gradient tolerance satisfied,N/A,0.00829866666666667
+Fletcher-Reeves,1000,FD,1e-04,N/A,N/A,9.95889691443637e-09,2121,30000,Gradient tolerance satisfied,N/A,1.01641258333333
+Modified Newton,100000,true,-,true,-,3.40188769768494e-07,300,300,Maximum iterations reached,N/A,0.751894041666667
+Fletcher-Reeves,100000,true,-,N/A,N/A,8.86320174175223,30000,30000,Maximum iterations reached,N/A,1403.81264483333
+Modified Newton,100000,true,-,FD,1e-04,2.15294060052281e-07,300,300,Maximum iterations reached,N/A,1.267517125
+Fletcher-Reeves,100000,true,-,N/A,N/A,8.86320174175223,30000,30000,Maximum iterations reached,N/A,1403.81264483333
+Modified Newton,100000,FD,1e-04,FD,1e-04,2.17533175621571e-07,300,300,Maximum iterations reached,N/A,0.948578208333333
+Fletcher-Reeves,100000,FD,1e-04,N/A,N/A,9.51951515465949,30000,30000,Maximum iterations reached,N/A,1299.94271370833
